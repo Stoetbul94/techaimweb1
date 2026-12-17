@@ -23,7 +23,7 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link href="/" className="inline-block">
-              <BrandWordmark className="text-xl lg:text-2xl" />
+              <BrandWordmark />
             </Link>
             <p className="mt-4 text-sm text-brand-text-primary">
               Precision Measurement and Performance Analytics Platform for Shooting Sports
