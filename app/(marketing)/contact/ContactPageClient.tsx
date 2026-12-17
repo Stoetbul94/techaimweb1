@@ -2,14 +2,16 @@
 
 import { useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
-import { CalendarDays, Mail, MapPin, MessageCircle } from "lucide-react";
+import { Mail, MapPin, MessageCircle } from "lucide-react";
 import ConversionStrip from "@/components/layout/ConversionStrip";
 import PageHero from "@/components/layout/PageHero";
 import SocialLinks from "@/components/ui/SocialLinks";
 import { submitContactForm } from "@/app/actions/contact";
 import { contactEmail, whatsappLink } from "@/lib/contact";
 
-const interests = ["Match 10", "Match 50", "Future Systems", "Range Consultation", "Software Demo", "API Access"];
+const interests = ["Match 10", "Match 50", "Not sure yet"];
+const simplify = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
+const field = "mt-2 w-full rounded-md border border-brand-border bg-brand-bg/70 px-4 py-3 text-base text-brand-text-primary outline-none transition focus:border-brand-neon";
 
 function ContactFormInner() {
   const searchParams = useSearchParams();
@@ -29,44 +31,42 @@ function ContactFormInner() {
 
   return (
     <>
-      <PageHero eyebrow="Contact" title={intentLabel} description="Book a demo, request a quotation or speak with our engineering team." />
+      <PageHero eyebrow="Contact" title={intentLabel} description="Book a demo or ask for a quote. We reply within 1 business day." />
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <form action={handleSubmit} className="glass p-6 md:p-8">
             <div className="grid gap-5 md:grid-cols-2">
               <label className="text-sm text-brand-text-primary">
-                Full Name
-                <input className="mt-2 w-full border border-brand-border bg-brand-bg px-4 py-3 text-brand-text-primary outline-none focus:border-brand-crimson" name="name" required />
-              </label>
-              <label className="text-sm text-brand-text-primary">
-                Company / Club / Range
-                <input className="mt-2 w-full border border-brand-border bg-brand-bg px-4 py-3 text-brand-text-primary outline-none focus:border-brand-crimson" name="company" />
+                Name
+                <input className={field} name="name" autoComplete="name" required />
               </label>
               <label className="text-sm text-brand-text-primary">
                 Email
-                <input type="email" className="mt-2 w-full border border-brand-border bg-brand-bg px-4 py-3 text-brand-text-primary outline-none focus:border-brand-crimson" name="email" required />
+                <input type="email" className={field} name="email" autoComplete="email" inputMode="email" required />
               </label>
-              <label className="text-sm text-brand-text-primary">
-                Phone
-                <input className="mt-2 w-full border border-brand-border bg-brand-bg px-4 py-3 text-brand-text-primary outline-none focus:border-brand-crimson" name="phone" />
+              <label className="text-sm text-brand-text-primary md:col-span-2">
+                Phone <span className="text-brand-text-muted">(optional)</span>
+                <input type="tel" className={field} name="phone" autoComplete="tel" inputMode="tel" />
               </label>
               <label className="text-sm text-brand-text-primary md:col-span-2">
                 Message
-                <textarea className="mt-2 min-h-32 w-full border border-brand-border bg-brand-bg px-4 py-3 text-brand-text-primary outline-none focus:border-brand-crimson" name="message" required />
+                <textarea className={`${field} min-h-28`} name="message" placeholder="Tell us about your club or range and what you need." required />
               </label>
             </div>
             <fieldset className="mt-6">
-              <legend className="text-sm text-brand-text-primary">I&apos;m interested in:</legend>
-              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              <legend className="text-sm text-brand-text-primary">Interested in <span className="text-brand-text-muted">(optional)</span></legend>
+              <div className="mt-3 flex flex-wrap gap-2">
                 {interests.map((interest) => (
-                  <label key={interest} className="flex items-center gap-3 text-sm">
-                    <input type="checkbox" name="interest" value={interest} className="h-4 w-4 accent-brand-crimson" />
-                    {interest}
+                  <label key={interest} className="cursor-pointer">
+                    <input type="radio" name="interest" value={interest} defaultChecked={product !== "" && simplify(product) === simplify(interest)} className="peer sr-only" />
+                    <span className="block rounded-full border border-brand-border px-4 py-2 text-sm text-brand-text-body transition peer-checked:border-brand-neon peer-checked:bg-brand-neon/15 peer-checked:text-brand-text-primary peer-focus-visible:ring-2 peer-focus-visible:ring-brand-neon">
+                      {interest}
+                    </span>
                   </label>
                 ))}
               </div>
             </fieldset>
-            <button type="submit" className="mt-8 bg-brand-crimson px-8 py-3 font-heading text-sm font-semibold text-brand-text-primary">
+            <button type="submit" className="mt-8 w-full rounded-md bg-gradient-to-r from-brand-crimson to-brand-neon px-8 py-4 font-heading text-base font-semibold text-white shadow-[0_0_24px_rgba(255,61,127,0.35)] sm:w-auto">
               Send Message
             </button>
             <p className="mt-3 text-xs text-brand-text-muted">
@@ -102,13 +102,6 @@ function ContactFormInner() {
             </div>
           </div>
         </div>
-        <section className="mt-12 border-l-4 border-brand-crimson bg-brand-panel p-6 md:p-8">
-          <div className="flex items-center gap-3">
-            <CalendarDays className="text-brand-crimson" />
-            <h2 className="font-heading text-3xl font-bold text-brand-text-primary">Book a Demo</h2>
-          </div>
-          <p className="mt-3 text-sm">Prefer WhatsApp? Use the button above for the fastest response.</p>
-        </section>
       </section>
     </>
   );
