@@ -1,7 +1,7 @@
 "use client";
 
 import { Canvas, useFrame } from "@react-three/fiber";
-import { ContactShadows } from "@react-three/drei";
+import { ContactShadows, Grid, Sparkles } from "@react-three/drei";
 import { Suspense, type MutableRefObject } from "react";
 import TargetModel from "./TargetModel";
 
@@ -27,6 +27,20 @@ export default function TargetCanvas({ progress }: { progress: MutableRefObject<
       <ResponsiveCamera />
       <Suspense fallback={null}>
         <TargetModel progress={progress} />
+        <Grid
+          position={[0, -1.95, 0]}
+          args={[30, 30]}
+          cellSize={0.4}
+          cellThickness={0.6}
+          cellColor="#5a0020"
+          sectionSize={2}
+          sectionThickness={1.1}
+          sectionColor="#ff3d7f"
+          fadeDistance={14}
+          fadeStrength={1.5}
+          infiniteGrid
+        />
+        <Sparkles count={70} scale={[7, 5, 4]} size={2.2} speed={0.35} color="#ff3d7f" opacity={0.7} />
         <ContactShadows position={[0, -1.9, 0]} opacity={0.5} scale={8} blur={2.6} far={3} />
       </Suspense>
     </Canvas>

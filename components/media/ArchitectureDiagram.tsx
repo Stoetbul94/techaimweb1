@@ -19,7 +19,7 @@ export default function ArchitectureDiagram({ asset, className, caption }: Archi
         sizes={imageSizes.architecture}
         hoverZoom={false}
         fadeIn
-        className="border border-brand-border bg-brand-panel"
+        className="glass"
         imageClassName="object-contain p-2 md:p-4"
       />
       {caption ? <figcaption className="text-center font-mono text-xs text-brand-text-muted">{caption}</figcaption> : null}

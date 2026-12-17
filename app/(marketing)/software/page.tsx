@@ -31,7 +31,7 @@ export default function SoftwarePage() {
             caption="TechAim PLC and network topology"
           />
         </div>
-        <div className="mt-12 border border-brand-border bg-brand-panel p-8 md:flex md:items-center md:justify-between">
+        <div className="mt-12 glass p-8 md:flex md:items-center md:justify-between">
           <div>
             <h3 className="font-heading text-xl font-bold text-brand-text-primary">Developer API</h3>
             <p className="mt-2 max-w-xl text-sm leading-7">

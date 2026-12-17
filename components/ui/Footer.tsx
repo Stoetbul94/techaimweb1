@@ -18,7 +18,7 @@ const company = [
 
 export default function Footer() {
   return (
-    <footer className="border-t-2 border-brand-crimson bg-brand-elevated">
+    <footer className="relative border-t border-brand-neon/30 bg-brand-elevated shadow-[0_-1px_24px_rgba(255,61,127,0.15)]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -28,14 +28,14 @@ export default function Footer() {
             <p className="mt-4 text-sm text-brand-text-primary">
               Precision Measurement and Performance Analytics Platform for Shooting Sports
             </p>
-            <p className="mt-3 text-sm text-brand-text-muted">Engineered for competition-grade accuracy</p>
-            <h3 className="mt-6 font-heading text-sm font-semibold uppercase tracking-[0.16em] text-brand-text-primary">
+            
+            <h3 className="mt-6 font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-neon">
               Follow us
             </h3>
             <SocialLinks variant="footer" />
           </div>
           <div>
-            <h3 className="font-heading text-sm font-semibold uppercase tracking-[0.16em] text-brand-text-primary">Products</h3>
+            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-neon">Products</h3>
             <div className="mt-5 flex flex-col gap-3 text-sm">
               {products.map((product) => (
                 <Link key={product.slug} href={`/products/${product.slug}`} className="transition hover:text-brand-crimson">
@@ -45,7 +45,7 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="font-heading text-sm font-semibold uppercase tracking-[0.16em] text-brand-text-primary">Company</h3>
+            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-neon">Company</h3>
             <div className="mt-5 flex flex-col gap-3 text-sm">
               {company.map((item) => (
                 <Link key={item.href} href={item.href} className="transition hover:text-brand-crimson">
@@ -55,7 +55,7 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="font-heading text-sm font-semibold uppercase tracking-[0.16em] text-brand-text-primary">Contact</h3>
+            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-neon">Contact</h3>
             <Link
               href={whatsappLink(`Hi, I'm interested in ${BRAND_NAME}`)}
               target="_blank"

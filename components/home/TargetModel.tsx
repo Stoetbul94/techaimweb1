@@ -1,6 +1,6 @@
 "use client";
 
-import { RoundedBox } from "@react-three/drei";
+import { Edges, RoundedBox } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
 import { useMemo, useRef, type MutableRefObject } from "react";
 import * as THREE from "three";
@@ -54,6 +54,7 @@ export default function TargetModel({ progress }: { progress: MutableRefObject<n
   const sensors = useRef<THREE.Group>(null);
   const back = useRef<THREE.Group>(null);
   const shot = useRef<THREE.Mesh>(null);
+  const scan = useRef<THREE.Mesh>(null);
   const ripple = useRef<THREE.Mesh>(null);
   const beams = useRef<THREE.Group>(null);
   const logo = useLogoTexture();
@@ -112,6 +113,11 @@ export default function TargetModel({ progress }: { progress: MutableRefObject<n
       });
     }
 
+    if (scan.current) {
+      scan.current.position.y = -1.5 + ((t * 0.6) % 1) * 3;
+      (scan.current.material as THREE.MeshBasicMaterial).opacity = open * 0.35;
+    }
+
     // shot lands at p≈0.72
     const hit = smooth(0.68, 0.74, p);
     if (shot.current) {
@@ -130,6 +136,7 @@ export default function TargetModel({ progress }: { progress: MutableRefObject<n
       <group ref={shell} position={[0, 0, 0.25]}>
         <mesh geometry={frontGeometry} castShadow>
           <meshStandardMaterial color={GREEN} roughness={0.38} metalness={0.45} />
+          <Edges threshold={20} color="#ff3d7f" />
         </mesh>
         {logo && (
           <mesh position={[0, -0.95, 0.06]}>
@@ -208,11 +215,22 @@ export default function TargetModel({ progress }: { progress: MutableRefObject<n
         ))}
       </group>
 
+      {/* scanning light plane, visible while opened */}
+      <mesh ref={scan} rotation={[0, 0, 0]}>
+        <boxGeometry args={[2.6, 0.02, 2.4]} />
+        <meshBasicMaterial color="#ff3d7f" transparent opacity={0} toneMapped={false} />
+      </mesh>
+
       {/* back housing + black mounting plate */}
       <group ref={back} position={[0, 0, -0.25]}>
         <RoundedBox args={[2.2, 3, 0.36]} radius={0.06} smoothness={4} castShadow>
           <meshStandardMaterial color={GREEN} roughness={0.42} metalness={0.4} />
         </RoundedBox>
+        <mesh>
+          <boxGeometry args={[2.22, 3.02, 0.38]} />
+          <meshBasicMaterial visible={false} />
+          <Edges color="#ff3d7f" />
+        </mesh>
         <mesh position={[1.22, 0.1, -0.05]}>
           <boxGeometry args={[0.22, 2.6, 0.05]} />
           <meshStandardMaterial color="#0a0a0a" roughness={0.4} metalness={0.7} />

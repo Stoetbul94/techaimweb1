@@ -29,7 +29,7 @@ export default function AnalyticsDemo() {
         <TabsTrigger value="compare">Compare</TabsTrigger>
       </TabsList>
       <TabsContent value="heatmap">
-        <div className="border border-brand-border bg-brand-panel p-6">
+        <div className="glass p-6">
           <p className="mb-4 text-sm">Click the target to add shots</p>
           <HeatmapChart shots={shots} interactive onAddShot={addShot} />
         </div>
@@ -37,7 +37,7 @@ export default function AnalyticsDemo() {
       <TabsContent value="group">
         <div className="grid gap-6 md:grid-cols-2">
           <HeatmapChart shots={shots} />
-          <div className="space-y-4 border border-brand-border bg-brand-panel p-6">
+          <div className="space-y-4 glass p-6">
             <Stat label="Mean Radius" value={`${stats.meanRadius.toFixed(2)} mm`} />
             <Stat label="Extreme Spread" value={`${stats.extremeSpread.toFixed(2)} mm`} />
             <Stat label="Average Score" value={stats.averageScore.toFixed(2)} />
@@ -46,14 +46,14 @@ export default function AnalyticsDemo() {
         </div>
       </TabsContent>
       <TabsContent value="trend">
-        <div className="border border-brand-border bg-brand-panel p-6">
+        <div className="glass p-6">
           <TrendChart />
         </div>
       </TabsContent>
       <TabsContent value="compare">
         <div className="grid gap-4 md:grid-cols-2">
           {athleteComparison.map((a) => (
-            <div key={a.name} className="border border-brand-border bg-brand-panel p-6">
+            <div key={a.name} className="glass p-6">
               <h4 className="font-heading text-lg font-bold text-brand-text-primary">{a.name}</h4>
               <div className="mt-4 space-y-2 font-mono text-sm">
                 <p>Avg Score: <span className="text-brand-telemetry">{a.avgScore}</span></p>

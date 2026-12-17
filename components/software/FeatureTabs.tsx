@@ -27,7 +27,7 @@ function MockDashboard({ feature }: { feature: (typeof features)[0] }) {
   const previewAsset = tabPreviewAssets[feature.id];
 
   return (
-    <div className="border border-brand-border bg-brand-panel">
+    <div className="glass">
       <div className="flex items-center gap-2 border-b border-brand-border bg-brand-surface px-4 py-3">
         <div className="h-2.5 w-2.5 rounded-full bg-brand-crimson" />
         <div className="h-2.5 w-2.5 rounded-full bg-brand-warning" />

@@ -47,7 +47,7 @@ export default function WhyTechAimArms() {
               key={pillar.title}
               variants={fadeUp}
               whileHover={{ y: -4 }}
-              className="group border border-brand-border bg-brand-panel p-6 transition-colors hover:border-brand-crimson/50"
+              className="group glass p-6 transition-colors hover:border-brand-crimson/50"
             >
               <pillar.icon className="h-8 w-8 text-brand-crimson transition-transform group-hover:scale-110" />
               <h3 className="mt-5 font-heading text-xl font-bold text-brand-text-primary">{pillar.title}</h3>

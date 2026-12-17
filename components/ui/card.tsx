@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 const Card = React.forwardRef<HTMLDivElement, React.HTMLAttributes<HTMLDivElement>>(
   ({ className, ...props }, ref) => (
-    <div ref={ref} className={cn("border border-brand-border bg-brand-panel", className)} {...props} />
+    <div ref={ref} className={cn("glass", className)} {...props} />
   ),
 );
 Card.displayName = "Card";

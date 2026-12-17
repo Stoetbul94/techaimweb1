@@ -23,7 +23,7 @@ export default function NewsPage() {
         <h1 className="mt-5 font-heading text-5xl font-bold text-brand-text-primary md:text-7xl">News</h1>
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {posts.map((post) => (
-            <article key={post.title} className="border border-brand-border bg-brand-panel p-6">
+            <article key={post.title} className="glass p-6">
               <p className="text-sm text-brand-crimson">{post.date}</p>
               <h2 className="mt-4 font-heading text-2xl font-bold text-brand-text-primary">{post.title}</h2>
               <p className="mt-4 leading-7">{post.body}</p>

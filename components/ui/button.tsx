@@ -8,13 +8,13 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-brand-crimson px-8 py-3 text-brand-text-primary hover:bg-brand-crimson/90",
+        default: "bg-gradient-to-r from-brand-crimson to-brand-neon px-8 py-3 text-brand-text-primary shadow-[0_0_24px_rgba(255,61,127,0.35)] hover:shadow-[0_0_36px_rgba(255,61,127,0.6)] transition-shadow",
         outline:
-          "border border-brand-crimson px-8 py-3 text-brand-crimson hover:bg-brand-crimson hover:text-brand-text-primary",
+          "border border-brand-neon/60 px-8 py-3 text-brand-neon hover:bg-brand-neon/10 hover:shadow-[0_0_24px_rgba(255,61,127,0.35)]",
         ghost: "text-brand-text-body hover:text-brand-text-primary",
-        cta: "bg-brand-crimson px-8 py-3 text-brand-text-primary hover:bg-brand-crimson/90",
+        cta: "bg-gradient-to-r from-brand-crimson to-brand-neon px-8 py-3 text-brand-text-primary shadow-[0_0_24px_rgba(255,61,127,0.35)] hover:shadow-[0_0_36px_rgba(255,61,127,0.6)] transition-shadow",
         secondary:
-          "border border-brand-text-primary px-8 py-3 text-brand-text-primary hover:bg-brand-text-primary hover:text-brand-bg",
+          "border border-white/25 bg-white/[0.03] px-8 py-3 text-brand-text-primary backdrop-blur hover:border-white/60 hover:bg-white/10",
       },
       size: {
         default: "px-8 py-3",

@@ -14,7 +14,7 @@ export default function ApiExplorer() {
   }
 
   return (
-    <div className="mt-12 border border-brand-border bg-brand-panel p-6">
+    <div className="mt-12 glass p-6">
       <h3 className="font-heading text-xl font-bold text-brand-text-primary">Interactive API Explorer</h3>
       <p className="mt-2 text-sm text-brand-text-body">Try endpoints with mock responses (sandbox coming soon)</p>
       <div className="mt-6 grid gap-4 md:grid-cols-2">
