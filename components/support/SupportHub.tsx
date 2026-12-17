@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Input } from "@/components/ui/input";
 import { submitSupportTicket } from "@/app/actions/support";
+import { contactEmail } from "@/lib/contact";
 
 const faqs = [
   { q: "How quickly are shots detected?", a: "Shots are registered in under 2ms with competition-grade accuracy on all approved systems." },
@@ -88,7 +89,7 @@ export default function SupportHub() {
           </button>
         </form>
         {status === "success" && <p className="mt-4 text-sm text-brand-success">Ticket submitted successfully. We will respond within 1 business day.</p>}
-        {status === "error" && <p className="mt-4 text-sm text-brand-signal">Something went wrong. Please try again or contact us via WhatsApp.</p>}
+        {status === "error" && <p className="mt-4 text-sm text-brand-signal">Your ticket could not be sent. Please email us at <a className="underline" href={`mailto:${contactEmail}`}>{contactEmail}</a> or contact us via WhatsApp.</p>}
       </div>
     </div>
   );

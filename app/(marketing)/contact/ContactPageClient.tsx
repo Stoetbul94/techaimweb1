@@ -70,6 +70,13 @@ function ContactFormInner() {
               Send Message
             </button>
             {status === "success" && <p className="mt-4 text-sm text-brand-success">Message sent. We will respond within 1 business day.</p>}
+            {status === "error" && (
+              <p className="mt-4 text-sm text-brand-signal">
+                Your message could not be sent. Please email us at{" "}
+                <a className="underline" href={`mailto:${contactEmail}`}>{contactEmail}</a> or message us on{" "}
+                <a className="underline" href={whatsappLink("Hi, I'm interested in TECH AIM")} target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+              </p>
+            )}
           </form>
           <div className="space-y-5">
             <a href={whatsappLink("Hi, I'm interested in TECH AIM")} target="_blank" rel="noopener noreferrer" className="block border border-[#25D366]/60 bg-brand-panel p-6">
