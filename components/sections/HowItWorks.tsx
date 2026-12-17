@@ -6,7 +6,7 @@ import { fadeUp, staggerContainer } from "@/lib/motion";
 
 const steps = [
   { icon: Target, label: "Shot Impact", desc: "Projectile contacts electronic target surface" },
-  { icon: Radio, label: "Sensor Detection", desc: "Instant shot registration with sub-ms latency" },
+  { icon: Radio, label: "Sensor Detection", desc: "The shot is registered the moment it passes through" },
   { icon: Crosshair, label: "Coordinate Calculation", desc: "Precise X/Y position computed in real time" },
   { icon: BarChart3, label: "Analytics Engine", desc: "Grouping, trends and performance metrics processed" },
   { icon: Activity, label: "Live Display", desc: "Scores and insights delivered to athletes and coaches" },
@@ -18,7 +18,7 @@ export default function HowItWorks() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <p className="font-body text-xs uppercase tracking-[0.2em] text-brand-crimson">How it works</p>
         <h2 className="mt-4 font-heading text-[clamp(2rem,4vw,3rem)] font-bold text-brand-text-primary">
-          From impact to insight in milliseconds
+          From impact to insight, instantly
         </h2>
         <motion.div
           variants={staggerContainer}
