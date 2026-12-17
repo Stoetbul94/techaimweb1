@@ -8,6 +8,7 @@ import { BRAND_NAME } from "@/lib/brand";
 import { getMetadataBase } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -105,6 +106,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <FloatingWhatsApp />
+        <Analytics />
       </body>
     </html>
   );
