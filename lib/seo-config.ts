@@ -35,9 +35,9 @@ export const staticSeoPages: StaticSeoEntry[] = [
   },
   {
     path: "/software",
-    title: "Range Control Software",
+    title: "Tech Aim Scoring Software",
     description:
-      "Live scoring, athlete management, competition workflows, and cloud sync for modern shooting ranges and match officials.",
+      "Tech Aim shows every shot on screen as it is fired, scores it automatically and turns each session into PDF reports. 10 m air rifle and pistol, 50 m rifle, finals and Training Lab. Windows 10 and 11.",
   },
   {
     path: "/analytics",
