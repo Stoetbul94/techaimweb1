@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Cpu, Network, ShieldCheck } from "lucide-react";
 
 const pillars = [
-  ["Electronic Target Array", Cpu, "Optical sensing and tuned target arrays provide precise electronic scoring with durable range hardware.", ["Precise shot location", "Calibrated scoring"]],
+  ["Electronic Target Array", Cpu, "Every shot is located and scored automatically, on durable hardware built for the range.", ["Precise shot location", "Calibrated scoring"]],
   ["Communication Network", Network, "Low-latency wired and wireless transmission keeps every firing point synchronized with control and display layers.", ["Instant result on screen", "Bluetooth + Ethernet"]],
   ["Scoring Software", ShieldCheck, "Cross-platform software handles live scoring, analytics, and match workflows.", ["Match workflows", "Cloud-ready reporting"]],
 ];
