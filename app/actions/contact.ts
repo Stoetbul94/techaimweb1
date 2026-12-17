@@ -1,22 +1,31 @@
 "use server";
 
-export async function submitContactForm(formData: FormData) {
-  const name = formData.get("name") as string;
-  const email = formData.get("email") as string;
-  const message = formData.get("message") as string;
+import { isEmail, sendEnquiry } from "@/lib/send-enquiry";
 
-  if (!name || !email || !message) {
+export async function submitContactForm(formData: FormData) {
+  const name = String(formData.get("name") ?? "").trim();
+  const email = String(formData.get("email") ?? "").trim();
+  const message = String(formData.get("message") ?? "").trim();
+
+  if (!name || !email || !message || !isEmail(email)) {
     return { success: false };
   }
 
-  console.log("[Contact Form]", {
-    name,
-    email,
-    message,
-    company: formData.get("company"),
-    phone: formData.get("phone"),
-    intent: formData.get("intent"),
+  const intent = String(formData.get("intent") ?? "") || "general";
+  const sent = await sendEnquiry({
+    subject: `Website enquiry (${intent}) from ${name}`,
+    replyTo: email,
+    fields: [
+      ["Name", name],
+      ["Email", email],
+      ["Phone", formData.get("phone")],
+      ["Company / club", formData.get("company")],
+      ["Request type", intent],
+      ["Product", formData.get("product")],
+      ["Interested in", formData.getAll("interest")],
+      ["Message", message],
+    ],
   });
 
-  return { success: true };
+  return { success: sent };
 }

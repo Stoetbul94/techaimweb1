@@ -26,7 +26,7 @@ Create `.env.local` from `.env.example`.
 
 ```bash
 NEXT_PUBLIC_WHATSAPP_NUMBER=27845173783
-NEXT_PUBLIC_CONTACT_EMAIL=arnoldbailie6@gmail.com
+NEXT_PUBLIC_CONTACT_EMAIL=techaim10.9@gmail.com
 ```
 
 ## Deployment

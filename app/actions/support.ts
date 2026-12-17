@@ -1,17 +1,28 @@
 "use server";
 
-export async function submitSupportTicket(formData: FormData) {
-  const name = formData.get("name") as string;
-  const email = formData.get("email") as string;
-  const subject = formData.get("subject") as string;
-  const message = formData.get("message") as string;
+import { isEmail, sendEnquiry } from "@/lib/send-enquiry";
 
-  if (!name || !email || !subject || !message) {
+export async function submitSupportTicket(formData: FormData) {
+  const name = String(formData.get("name") ?? "").trim();
+  const email = String(formData.get("email") ?? "").trim();
+  const subject = String(formData.get("subject") ?? "").trim();
+  const message = String(formData.get("message") ?? "").trim();
+
+  if (!name || !email || !subject || !message || !isEmail(email)) {
     return { success: false };
   }
 
-  // Log ticket for now — connect to email/CRM in production
-  console.log("[Support Ticket]", { name, email, subject, message, company: formData.get("company") });
+  const sent = await sendEnquiry({
+    subject: `Website support ticket: ${subject}`,
+    replyTo: email,
+    fields: [
+      ["Name", name],
+      ["Email", email],
+      ["Company", formData.get("company")],
+      ["Subject", subject],
+      ["Message", message],
+    ],
+  });
 
-  return { success: true };
+  return { success: sent };
 }
