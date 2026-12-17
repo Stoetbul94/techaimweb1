@@ -28,7 +28,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       <div className="flex flex-1 flex-col p-6">
         <div className="flex items-center gap-2">
           <Badge variant={product.status === "available" ? "default" : "outline"}>
-            {product.status === "available" ? "Available" : "Coming Soon"}
+            {product.status === "available" ? "Available" : "In Development"}
           </Badge>
           {product.distance && <Badge variant="outline">{product.distance}</Badge>}
         </div>

@@ -28,7 +28,7 @@ export default function ProductsPage() {
       <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
         <div className="flex items-center gap-4">
           <h2 className="font-heading text-3xl font-bold text-brand-text-primary">In Development</h2>
-          <span className="bg-brand-crimson px-3 py-1 text-xs font-semibold text-brand-text-primary">Coming Soon</span>
+          <span className="bg-brand-crimson px-3 py-1 text-xs font-semibold text-brand-text-primary">In Development</span>
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {upcoming.map((product) => (

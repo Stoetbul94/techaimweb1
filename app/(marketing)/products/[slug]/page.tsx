@@ -9,7 +9,6 @@ import FeatureGrid from "@/components/products/FeatureGrid";
 import ProductCard from "@/components/products/ProductCard";
 import SpecTable from "@/components/products/SpecTable";
 import ProductDetailMedia from "@/components/products/ProductDetailMedia";
-import TechnicalDrawing from "@/components/products/TechnicalDrawing";
 import {
   Accordion,
   AccordionContent,
@@ -25,7 +24,6 @@ const sections = [
   { id: "overview", label: "Overview" },
   { id: "specifications", label: "Specifications" },
   { id: "features", label: "Features" },
-  { id: "drawings", label: "Drawings" },
   { id: "compatibility", label: "Compatibility" },
   { id: "installation", label: "Installation" },
   { id: "faq", label: "FAQ" },
@@ -56,19 +54,27 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-3">
             <Badge variant={product.status === "available" ? "default" : "outline"}>
-              {product.status === "available" ? "Available" : "Coming Soon"}
+              {product.status === "available" ? "Available" : "In Development"}
             </Badge>
             <Badge variant="outline">{product.tagline}</Badge>
           </div>
           <h1 className="mt-6 font-heading text-4xl font-bold text-brand-text-primary md:text-6xl">{product.name}</h1>
           <p className="mt-4 max-w-2xl text-xl text-brand-text-primary">{product.headline}</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild variant="cta">
-              <Link href={`/contact?intent=quote&product=${product.slug}`}>Request Quotation</Link>
-            </Button>
-            <Button asChild variant="outline">
-              <Link href={`/downloads?product=${product.slug}`}>Download Datasheet</Link>
-            </Button>
+            {product.status === "available" ? (
+              <>
+                <Button asChild variant="cta">
+                  <Link href={`/contact?intent=quote&product=${product.slug}`}>Request Quotation</Link>
+                </Button>
+                <Button asChild variant="outline">
+                  <Link href={`/contact?product=${product.slug}`}>Request Datasheet</Link>
+                </Button>
+              </>
+            ) : (
+              <Button asChild variant="cta">
+                <Link href={`/contact?product=${product.slug}`}>Register Interest</Link>
+              </Button>
+            )}
             <Button asChild variant="secondary">
               <Link href="/contact?intent=demo">Book Demonstration</Link>
             </Button>
@@ -90,10 +96,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           <section id="features">
             <h2 className="mb-6 font-heading text-2xl font-bold text-brand-text-primary">Features</h2>
             <FeatureGrid features={product.features} />
-          </section>
-          <section id="drawings">
-            <h2 className="mb-6 font-heading text-2xl font-bold text-brand-text-primary">Technical Drawings</h2>
-            <TechnicalDrawing />
           </section>
           <section id="compatibility">
             <h2 className="mb-6 font-heading text-2xl font-bold text-brand-text-primary">Compatibility</h2>

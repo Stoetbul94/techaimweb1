@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "Precision measurement and performance analytics platform for shooting sports. Competition-grade shot detection, advanced analytics and instant feedback.",
   keywords: [
     "electronic targets",
-    "ISSF electronic scoring",
+    "electronic scoring targets",
     "shooting analytics",
     "precision measurement",
     "performance analytics",

@@ -62,7 +62,7 @@ export default function SystemsPage() {
             Precision Scoring Systems
           </h1>
           <p className="mt-6 text-lg leading-8">
-            Electronic target platforms for ISSF-aligned ranges, clubs, and federations across Africa.
+            Electronic target platforms for ranges, clubs, and federations.
           </p>
         </div>
       </section>

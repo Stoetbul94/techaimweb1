@@ -8,7 +8,7 @@ const pillars = [
   {
     icon: Target,
     title: "Precision",
-    description: "Competition-grade accuracy with sub-millimetre coordinate measurement on every shot.",
+    description: "Precise coordinate measurement on every shot, shown instantly.",
   },
   {
     icon: Shield,
@@ -23,7 +23,7 @@ const pillars = [
   {
     icon: Layers,
     title: "Integration",
-    description: "REST API, WebSocket feeds and cloud sync connect your entire range infrastructure.",
+    description: "Connected lane control and centralised scoring, with a developer API in development.",
   },
 ];
 

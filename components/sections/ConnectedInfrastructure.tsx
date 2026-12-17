@@ -13,9 +13,9 @@ const nodes = [
 ];
 
 const stats = [
-  ["< 2ms", "Scoring latency"],
-  ["0.001mm", "MPI precision"],
-  ["ISSF-aligned", "Rules-aware workflows"],
+  ["Instant", "Shot results"],
+  ["Live", "Scores on every lane"],
+  ["Club-ready", "Training and match workflows"],
 ];
 
 export default function ConnectedInfrastructure() {

@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import { Cpu, Network, ShieldCheck } from "lucide-react";
 
 const pillars = [
-  ["Electronic Target Array", Cpu, "Optical sensing and tuned target arrays provide sub-millimetre scoring accuracy with durable range hardware.", ["Sub-millimetre accuracy", "Competition-grade calibration"]],
-  ["Communication Network", Network, "Low-latency wired and wireless transmission keeps every firing point synchronized with control and display layers.", ["< 2ms scoring latency", "Bluetooth + Ethernet"]],
-  ["Scoring Software", ShieldCheck, "Cross-platform software handles live scoring, analytics, and ISSF-aligned match workflows.", ["ISSF workflows", "Cloud-ready reporting"]],
+  ["Electronic Target Array", Cpu, "Optical sensing and tuned target arrays provide precise electronic scoring with durable range hardware.", ["Precise shot location", "Calibrated scoring"]],
+  ["Communication Network", Network, "Low-latency wired and wireless transmission keeps every firing point synchronized with control and display layers.", ["Instant result on screen", "Bluetooth + Ethernet"]],
+  ["Scoring Software", ShieldCheck, "Cross-platform software handles live scoring, analytics, and match workflows.", ["Match workflows", "Cloud-ready reporting"]],
 ];
 
 export default function TechnologyPage() {
