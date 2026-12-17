@@ -35,7 +35,7 @@ export default function SoftwareAnalytics() {
             ))}
           </div>
         </div>
-        <div className="border border-brand-border bg-brand-panel p-5">
+        <div className="glass p-5">
           <div className="flex items-center justify-between border-b border-brand-border pb-4">
             <p className="font-heading font-semibold text-brand-text-primary">Session Analytics</p>
             <p className="text-sm text-brand-telemetry">LIVE</p>

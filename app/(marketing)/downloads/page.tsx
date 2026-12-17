@@ -15,7 +15,7 @@ export default function DownloadsPage() {
         description="Datasheets, installation guides and manuals are being prepared. We send them directly on request."
       />
       <section className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="border border-brand-border bg-brand-panel p-8">
+        <div className="glass p-8">
           <h2 className="font-heading text-xl font-semibold text-brand-text-primary">Need a datasheet or manual?</h2>
           <p className="mt-3 text-brand-text-muted">
             Tell us which product you are interested in and what you need. We will send the latest information by email.

@@ -108,11 +108,11 @@ export default function CinematicTargetScene() {
         <SceneLights />
         <TargetRig />
       </Canvas>
-      <div className="pointer-events-none absolute left-2 top-6 hidden border border-brand-border bg-brand-panel/80 px-4 py-3 backdrop-blur-md sm:left-6 sm:block">
+      <div className="pointer-events-none absolute left-2 top-6 hidden glass/80 px-4 py-3 backdrop-blur-md sm:left-6 sm:block">
         <p className="font-body text-[10px] uppercase tracking-[0.22em] text-brand-text-body">Target 1</p>
         <p className="mt-1 font-heading text-4xl font-bold text-brand-telemetry">10.2</p>
       </div>
-      <div className="pointer-events-none absolute bottom-8 right-2 hidden border border-brand-border bg-brand-panel/80 px-4 py-3 backdrop-blur-md sm:right-8 sm:block">
+      <div className="pointer-events-none absolute bottom-8 right-2 hidden glass/80 px-4 py-3 backdrop-blur-md sm:right-8 sm:block">
         <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.18em] text-brand-text-primary">
           <span className="h-2 w-2 rounded-full bg-brand-telemetry shadow-[0_0_14px_rgba(59,130,246,0.8)]" />
           Live grouping

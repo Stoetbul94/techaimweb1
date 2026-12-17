@@ -31,7 +31,7 @@ export default function AboutPage() {
             { label: "Sub-ms Detection", desc: "Instant shot registration" },
             { label: "Full API Access", desc: "Developer-first integration" },
           ].map((item) => (
-            <div key={item.label} className="border border-brand-border bg-brand-panel p-6 text-center">
+            <div key={item.label} className="glass p-6 text-center">
               <p className="font-heading text-lg font-bold text-brand-crimson">{item.label}</p>
               <p className="mt-2 text-sm">{item.desc}</p>
             </div>

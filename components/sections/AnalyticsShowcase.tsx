@@ -25,11 +25,11 @@ export default function AnalyticsShowcase() {
           </p>
         </motion.div>
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          <div className="border border-brand-border bg-brand-panel p-6">
+          <div className="glass p-6">
             <h3 className="font-heading text-lg font-semibold text-brand-text-primary">Shot Grouping</h3>
             <HeatmapChart shots={demoShots} />
           </div>
-          <div className="border border-brand-border bg-brand-panel p-6">
+          <div className="glass p-6">
             <h3 className="font-heading text-lg font-semibold text-brand-text-primary">Score Trend</h3>
             <TrendChart />
             <div className="mt-6 grid grid-cols-3 gap-4 border-t border-brand-border pt-6">

@@ -32,7 +32,7 @@ function ContactFormInner() {
       <PageHero eyebrow="Contact" title={intentLabel} description="Book a demo, request a quotation or speak with our engineering team." />
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-          <form action={handleSubmit} className="border border-brand-border bg-brand-panel p-6 md:p-8">
+          <form action={handleSubmit} className="glass p-6 md:p-8">
             <div className="grid gap-5 md:grid-cols-2">
               <label className="text-sm text-brand-text-primary">
                 Full Name
@@ -87,16 +87,16 @@ function ContactFormInner() {
               <h2 className="mt-4 font-heading text-2xl font-bold text-brand-text-primary">Chat on WhatsApp</h2>
               <p className="mt-2">Get a response within 1 business day.</p>
             </a>
-            <div className="border border-brand-border bg-brand-panel p-6">
+            <div className="glass p-6">
               <h2 className="font-heading text-2xl font-bold text-brand-text-primary">Follow us</h2>
               <p className="mt-2 text-sm">Product demos, range updates, and competition content.</p>
               <SocialLinks variant="contact" />
             </div>
-            <div className="border border-brand-border bg-brand-panel p-6">
+            <div className="glass p-6">
               <Mail className="text-brand-crimson" />
               <p className="mt-3 text-brand-text-primary">{contactEmail}</p>
             </div>
-            <div className="border border-brand-border bg-brand-panel p-6">
+            <div className="glass p-6">
               <MapPin className="text-brand-crimson" />
               <p className="mt-3 text-brand-text-primary">South Africa</p>
             </div>

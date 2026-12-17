@@ -24,7 +24,7 @@ export default function DevelopersPage() {
             integrate with TECH AIM systems, contact us to discuss your requirements.
           </p>
         </div>
-        <div className="border border-brand-border bg-brand-panel p-6">
+        <div className="glass p-6">
           <h2 className="font-heading text-xl font-bold text-brand-text-primary">Authentication</h2>
           <p className="mt-3 text-sm leading-7">
             Obtain a bearer token via POST /v1/auth/token using your client credentials. Include the token in all subsequent requests:
@@ -41,7 +41,7 @@ export default function DevelopersPage() {
               {apiEndpoints
                 .filter((e) => e.tags.includes(tag))
                 .map((ep) => (
-                  <article key={`${ep.method}${ep.path}`} className="border border-brand-border bg-brand-panel p-6">
+                  <article key={`${ep.method}${ep.path}`} className="glass p-6">
                     <div className="flex flex-wrap items-center gap-3">
                       <span className="bg-brand-crimson px-2 py-1 font-mono text-xs font-bold text-brand-text-primary">{ep.method}</span>
                       <code className="font-mono text-sm text-brand-text-primary">{ep.path}</code>

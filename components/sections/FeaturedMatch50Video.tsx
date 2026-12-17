@@ -40,7 +40,7 @@ export default function FeaturedMatch50Video() {
             </Button>
           </div>
 
-          <div className="overflow-hidden border border-brand-border bg-brand-panel shadow-[0_24px_80px_rgba(0,0,0,0.35)]">
+          <div className="overflow-hidden glass shadow-[0_24px_80px_rgba(0,0,0,0.35)]">
             {youtubeId ? (
               <div className={cn("relative aspect-video w-full bg-brand-elevated")}>
                 <iframe

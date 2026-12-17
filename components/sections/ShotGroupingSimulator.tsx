@@ -36,7 +36,7 @@ export default function ShotGroupingSimulator() {
               ["14mm", "Group diameter"],
               ["1.8mm", "MPI offset"],
             ].map(([value, label]) => (
-              <div key={label} className="border border-brand-border bg-brand-panel p-4">
+              <div key={label} className="glass p-4">
                 <p className="font-heading text-2xl font-bold text-brand-telemetry">{value}</p>
                 <p className="mt-1 text-xs uppercase tracking-[0.14em]">{label}</p>
               </div>

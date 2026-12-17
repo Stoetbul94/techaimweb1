@@ -113,7 +113,7 @@ export default function SystemsPage() {
         </div>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {futureProducts.map(([name, discipline]) => (
-            <article key={name} className="border border-brand-border bg-brand-panel p-6 opacity-70">
+            <article key={name} className="glass p-6 opacity-70">
               <h3 className="font-heading text-2xl font-bold text-brand-text-primary">{name}</h3>
               <p className="mt-3">{discipline}</p>
               <Link href="/contact" className="mt-6 inline-block border border-brand-crimson px-4 py-2 text-sm text-brand-crimson">

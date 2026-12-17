@@ -61,7 +61,7 @@ export default function ConnectedInfrastructure() {
         </div>
         <div className="mt-12 grid gap-4 md:grid-cols-3">
           {stats.map(([value, label]) => (
-            <div key={value} className="border border-brand-border bg-brand-panel p-6">
+            <div key={value} className="glass p-6">
               <p className="font-heading text-3xl font-bold text-brand-telemetry">{value}</p>
               <p className="mt-2 text-sm">{label}</p>
             </div>

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Cpu, Network, ShieldCheck } from "lucide-react";
 
 const pillars = [
-  ["Electronic Target Array", Cpu, "Optical sensing and tuned target arrays provide precise electronic scoring with durable range hardware.", ["Precise shot location", "Calibrated scoring"]],
+  ["Electronic Target Array", Cpu, "Every shot is located and scored automatically, on durable hardware built for the range.", ["Precise shot location", "Calibrated scoring"]],
   ["Communication Network", Network, "Low-latency wired and wireless transmission keeps every firing point synchronized with control and display layers.", ["Instant result on screen", "Bluetooth + Ethernet"]],
   ["Scoring Software", ShieldCheck, "Cross-platform software handles live scoring, analytics, and match workflows.", ["Match workflows", "Cloud-ready reporting"]],
 ];
@@ -28,7 +28,7 @@ export default function TechnologyPage() {
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                className="border border-brand-border bg-brand-panel p-6"
+                className="glass p-6"
               >
                 <IconComponent className="text-brand-crimson" size={32} />
                 <h2 className="mt-5 font-heading text-2xl font-bold text-brand-text-primary">{title as string}</h2>
@@ -42,7 +42,7 @@ export default function TechnologyPage() {
             );
           })}
         </div>
-        <motion.section initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mt-16 grid gap-8 border border-brand-border bg-brand-panel p-8 lg:grid-cols-[1fr_260px]">
+        <motion.section initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mt-16 grid gap-8 glass p-8 lg:grid-cols-[1fr_260px]">
           <div>
             <h2 className="font-heading text-4xl font-bold text-brand-text-primary">Built for Precision Standards</h2>
             <p className="mt-5 max-w-3xl text-lg leading-8">

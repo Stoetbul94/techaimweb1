@@ -14,7 +14,7 @@ export default function ProductCard({ product }: ProductCardProps) {
   const imageAsset = getProductImage(product.slug);
 
   return (
-    <article className="flex h-full flex-col border-t-2 border-brand-crimson bg-brand-panel">
+    <article className="glass glow-hover flex h-full flex-col">
       {imageAsset ? (
         <ProductImage asset={imageAsset} variant="card" glowOnHover />
       ) : (
@@ -33,7 +33,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           {product.distance && <Badge variant="outline">{product.distance}</Badge>}
         </div>
         <h3 className="mt-4 font-heading text-2xl font-bold text-brand-text-primary">{product.name}</h3>
-        <p className="mt-1 text-sm text-brand-crimson">{product.tagline}</p>
+        <p className="mt-1 font-mono text-xs uppercase tracking-[0.16em] text-brand-neon">{product.tagline}</p>
         <p className="mt-3 flex-1 text-sm leading-7">{product.useCase}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {product.disciplines.map((d) => (

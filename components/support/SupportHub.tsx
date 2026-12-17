@@ -31,7 +31,7 @@ export default function SupportHub() {
           { label: "Video Tutorials", href: "#tutorials" },
           { label: "Submit a Ticket", href: "#ticket" },
         ].map((link) => (
-          <a key={link.label} href={link.href} className="border border-brand-border bg-brand-panel p-5 transition hover:border-brand-crimson">
+          <a key={link.label} href={link.href} className="glass p-5 transition hover:border-brand-crimson">
             <p className="font-heading font-semibold text-brand-text-primary">{link.label}</p>
           </a>
         ))}
@@ -54,7 +54,7 @@ export default function SupportHub() {
         <p className="mt-3 text-sm">Installation, calibration and software setup guides — coming soon.</p>
       </div>
 
-      <div id="ticket" className="border border-brand-border bg-brand-panel p-6">
+      <div id="ticket" className="glass p-6">
         <h2 className="font-heading text-xl font-bold text-brand-text-primary">Submit Support Ticket</h2>
         <form action={handleSubmit} className="mt-6 grid gap-4 md:grid-cols-2">
           <Input name="name" placeholder="Full name" required aria-label="Full name" />
