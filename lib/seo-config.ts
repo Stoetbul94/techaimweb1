@@ -28,7 +28,7 @@ export const staticSeoPages: StaticSeoEntry[] = [
     path: "/products",
     title: "Electronic Target Systems",
     description:
-      "Explore TechAim Match 10 and Match 50 electronic scoring systems for 10m and 50m rifle disciplines, with ISSF-aligned training workflows.",
+      "Explore TechAim Match 10 and Match 50 electronic scoring systems for 10m and 50m rifle disciplines, for training and club competition.",
     ogImage: PRODUCT_OG,
     ogImageWidth: 1024,
     ogImageHeight: 1536,
@@ -47,21 +47,21 @@ export const staticSeoPages: StaticSeoEntry[] = [
   },
   {
     path: "/downloads",
-    title: "Downloads & Documentation",
+    title: "Documents on Request",
     description:
-      "Datasheets, firmware, software installers, and technical documentation for TechAim electronic target systems.",
+      "Request datasheets, manuals and technical documents for TechAim electronic target systems.",
   },
   {
     path: "/developers",
-    title: "Developer API",
+    title: "Planned Developer API",
     description:
-      "REST API, WebSocket feeds, and webhooks to integrate TechAim scoring and range data with your systems.",
+      "Planned developer API for integrating TechAim scoring and range data with your systems (in development).",
   },
   {
     path: "/support",
     title: "Support & Knowledge Base",
     description:
-      "Technical support, FAQs, firmware updates, and resources for TechAim range operators and club administrators.",
+      "Technical support, FAQs and resources for TechAim range operators and club administrators.",
   },
   {
     path: "/about",
@@ -73,7 +73,12 @@ export const staticSeoPages: StaticSeoEntry[] = [
     path: "/news",
     title: "News & Industry Updates",
     description:
-      "ISSF-aligned scoring news, range modernization insights, and updates from the TechAim electronic target platform.",
+      "Electronic scoring news, range modernization insights, and updates from the TechAim electronic target platform.",
+  },
+  {
+    path: "/privacy",
+    title: "Privacy Notice",
+    description: "How TECH AIM (JAC Shooting Solutions (Pty) Ltd) handles personal information under POPIA.",
   },
   {
     path: "/contact",

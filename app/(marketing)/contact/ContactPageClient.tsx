@@ -69,6 +69,9 @@ function ContactFormInner() {
             <button type="submit" className="mt-8 bg-brand-crimson px-8 py-3 font-heading text-sm font-semibold text-brand-text-primary">
               Send Message
             </button>
+            <p className="mt-3 text-xs text-brand-text-muted">
+              We use your details only to respond to your enquiry. See our <a className="underline" href="/privacy">Privacy Notice</a>.
+            </p>
             {status === "success" && <p className="mt-4 text-sm text-brand-success">Message sent. We will respond within 1 business day.</p>}
             {status === "error" && (
               <p className="mt-4 text-sm text-brand-signal">

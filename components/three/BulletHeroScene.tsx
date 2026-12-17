@@ -387,12 +387,12 @@ export default function BulletHeroScene() {
 
         <div className="mt-3 flex justify-between">
           <span className="text-brand-text-muted">Response Time</span>
-          <span className="text-brand-telemetry">2ms</span>
+          <span className="text-brand-telemetry">Instant</span>
         </div>
 
         <div className="mt-2 flex justify-between">
-          <span className="text-brand-text-muted">Confidence</span>
-          <span className="text-brand-text-primary">99.9%</span>
+          <span className="text-brand-text-muted">Lane</span>
+          <span className="text-brand-text-primary">07</span>
         </div>
 
         <div className="mt-3 border-t border-white/[0.06] pt-3">

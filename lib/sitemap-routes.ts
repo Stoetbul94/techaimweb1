@@ -21,6 +21,7 @@ const staticRoutes: SitemapRouteConfig[] = [
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
   { path: "/news", changeFrequency: "weekly", priority: 0.7 },
   { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
 ];
 
 const productRoutes: SitemapRouteConfig[] = products.map((p) => ({

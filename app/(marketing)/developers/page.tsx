@@ -13,10 +13,17 @@ export default function DevelopersPage() {
     <main className="bg-brand-bg">
       <PageHero
         eyebrow="Developers"
-        title="API Documentation"
-        description="Integrate precision scoring and analytics into your applications with our REST API and real-time WebSocket feeds."
+        title="Planned Developer API"
+        description="A preview of the integration API we are developing for scoring and analytics data. It is not yet available to customers."
       />
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mb-8 border border-brand-crimson bg-brand-panel p-6">
+          <p className="font-heading font-semibold text-brand-text-primary">In development</p>
+          <p className="mt-2 text-sm leading-7">
+            The endpoints below show the planned design and may change. There is no public API or sandbox yet. If you need to
+            integrate with TECH AIM systems, contact us to discuss your requirements.
+          </p>
+        </div>
         <div className="border border-brand-border bg-brand-panel p-6">
           <h2 className="font-heading text-xl font-bold text-brand-text-primary">Authentication</h2>
           <p className="mt-3 text-sm leading-7">

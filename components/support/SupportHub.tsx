@@ -7,11 +7,11 @@ import { submitSupportTicket } from "@/app/actions/support";
 import { contactEmail } from "@/lib/contact";
 
 const faqs = [
-  { q: "How quickly are shots detected?", a: "Shots are registered in under 2ms with competition-grade accuracy on all approved systems." },
-  { q: "Is the system ISSF approved?", a: "No. TechAim systems are designed for ISSF-aligned training workflows, but formal ISSF approval is not currently claimed." },
-  { q: "Can I integrate with third-party software?", a: "Yes. Our REST API and WebSocket feeds allow integration with range management and scoring systems." },
+  { q: "How quickly are shots detected?", a: "Shots are registered instantly and shown on the shooter's screen straight away. Full specifications are available on request." },
+  { q: "Is the system ISSF approved?", a: "No. TechAim systems are not ISSF approved. They are designed for training and club competition." },
+  { q: "Can I integrate with third-party software?", a: "A developer API for range and scoring integration is planned. Contact us to discuss your integration needs." },
   { q: "What network requirements are needed?", a: "Ethernet is recommended for outdoor ranges. Bluetooth is supported for indoor 10m lanes via the control hub." },
-  { q: "How do I update firmware?", a: "Download the latest firmware from the Downloads page and follow the update guide in the user manual." },
+  { q: "How do I update firmware?", a: "Firmware updates are handled by our team. Contact us and we will guide you through the update." },
 ];
 
 export default function SupportHub() {
@@ -27,29 +27,14 @@ export default function SupportHub() {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
           { label: "Knowledge Base", href: "#faq" },
-          { label: "Firmware Downloads", href: "/downloads?category=firmware" },
+          { label: "Request Documents", href: "/downloads" },
           { label: "Video Tutorials", href: "#tutorials" },
-          { label: "System Status", href: "#status" },
+          { label: "Submit a Ticket", href: "#ticket" },
         ].map((link) => (
           <a key={link.label} href={link.href} className="border border-brand-border bg-brand-panel p-5 transition hover:border-brand-crimson">
             <p className="font-heading font-semibold text-brand-text-primary">{link.label}</p>
           </a>
         ))}
-      </div>
-
-      <div id="status" className="border border-brand-border bg-brand-panel p-6">
-        <h2 className="font-heading text-xl font-bold text-brand-text-primary">System Status</h2>
-        <div className="mt-4 space-y-3">
-          {["Cloud Sync", "API", "Documentation Portal"].map((service) => (
-            <div key={service} className="flex items-center justify-between border-b border-brand-border pb-3">
-              <span>{service}</span>
-              <span className="flex items-center gap-2 font-mono text-xs text-brand-success">
-                <span className="h-2 w-2 rounded-full bg-brand-success" />
-                Operational
-              </span>
-            </div>
-          ))}
-        </div>
       </div>
 
       <div id="faq">
@@ -69,7 +54,7 @@ export default function SupportHub() {
         <p className="mt-3 text-sm">Installation, calibration and software setup guides — coming soon.</p>
       </div>
 
-      <div className="border border-brand-border bg-brand-panel p-6">
+      <div id="ticket" className="border border-brand-border bg-brand-panel p-6">
         <h2 className="font-heading text-xl font-bold text-brand-text-primary">Submit Support Ticket</h2>
         <form action={handleSubmit} className="mt-6 grid gap-4 md:grid-cols-2">
           <Input name="name" placeholder="Full name" required aria-label="Full name" />
@@ -87,6 +72,9 @@ export default function SupportHub() {
           <button type="submit" className="bg-brand-crimson px-8 py-3 font-heading text-sm font-semibold text-brand-text-primary md:col-span-2">
             Submit Ticket
           </button>
+          <p className="text-xs text-brand-text-muted md:col-span-2">
+            We use your details only to handle your ticket. See our <a className="underline" href="/privacy">Privacy Notice</a>.
+          </p>
         </form>
         {status === "success" && <p className="mt-4 text-sm text-brand-success">Ticket submitted successfully. We will respond within 1 business day.</p>}
         {status === "error" && <p className="mt-4 text-sm text-brand-signal">Your ticket could not be sent. Please email us at <a className="underline" href={`mailto:${contactEmail}`}>{contactEmail}</a> or contact us via WhatsApp.</p>}

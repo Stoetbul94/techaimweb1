@@ -10,9 +10,10 @@ const company = [
   { href: "/about", label: "About" },
   { href: "/analytics", label: "Analytics" },
   { href: "/developers", label: "Developers / API" },
-  { href: "/news", label: "News / ISSF" },
+  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
   { href: "/support", label: "Support" },
+  { href: "/privacy", label: "Privacy Notice" },
 ];
 
 export default function Footer() {
@@ -70,7 +71,7 @@ export default function Footer() {
         </div>
         <div className="mt-12 border-t border-brand-border pt-6 text-sm text-brand-text-muted/90 md:flex md:items-center md:justify-between">
           <p>Copyright 2026 {BRAND_NAME}. All rights reserved.</p>
-          <p className="mt-3 text-brand-crimson md:mt-0">ISSF-aligned scoring workflows</p>
+          <p className="mt-3 text-brand-crimson md:mt-0">Electronic scoring for training and club competition</p>
         </div>
       </div>
     </footer>
