@@ -69,6 +69,27 @@ export default function RangePage() {
         description="Explained simply: what happens when you shoot, what one lane needs, and how all the targets connect into one range with a big screen for supporters."
       />
 
+      {/* Video */}
+      <section className="mx-auto max-w-5xl px-4 pt-16 sm:px-6 lg:px-8">
+        <Eyebrow>Watch</Eyebrow>
+        <h2 className="mt-4 font-heading text-3xl font-bold text-brand-text-primary md:text-4xl">How it works in 30 seconds</h2>
+        <div className="glass mt-8 overflow-hidden p-2">
+          <video
+            className="h-auto w-full rounded"
+            src="/video/how-a-tech-aim-range-works.mp4"
+            poster="/video/how-a-tech-aim-range-works-poster.webp"
+            width={1920}
+            height={1080}
+            controls
+            muted
+            playsInline
+            preload="none"
+          >
+            Your browser cannot play this video.
+          </video>
+        </div>
+      </section>
+
       {/* One lane */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center gap-3">
