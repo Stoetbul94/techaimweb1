@@ -34,6 +34,12 @@ export const staticSeoPages: StaticSeoEntry[] = [
     ogImageHeight: 1536,
   },
   {
+    path: "/range",
+    title: "How a Tech Aim Range Works",
+    description:
+      "How Tech Aim electronic scoring works, explained simply: one target, one cable, one computer per lane, and the Range Management System in development for whole ranges.",
+  },
+  {
     path: "/software",
     title: "Tech Aim Scoring Software",
     description:
