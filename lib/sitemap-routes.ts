@@ -14,6 +14,7 @@ const staticRoutes: SitemapRouteConfig[] = [
   { path: "", changeFrequency: "weekly", priority: 1 },
   { path: "/products", changeFrequency: "weekly", priority: 0.9 },
   { path: "/software", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/range", changeFrequency: "monthly", priority: 0.8 },
   { path: "/analytics", changeFrequency: "monthly", priority: 0.85 },
   { path: "/downloads", changeFrequency: "monthly", priority: 0.75 },
   { path: "/developers", changeFrequency: "monthly", priority: 0.75 },
