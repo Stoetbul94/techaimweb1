@@ -4,7 +4,7 @@ import { buildStaticPageMetadata } from "@/lib/seo-config";
 import ConversionStrip from "@/components/layout/ConversionStrip";
 import PageHero from "@/components/layout/PageHero";
 import Flow from "@/components/range/Flow";
-import RangeDiagram from "@/components/range/RangeDiagram";
+import RangeIllustration from "@/components/range/RangeIllustration";
 
 export const metadata = buildStaticPageMetadata("/range");
 
@@ -13,6 +13,13 @@ const oneLane = [
   { icon: Cable, title: "A cable carries it", text: "A USB cable sends the spot where the shot landed to the computer next to the lane." },
   { icon: Laptop, title: "The computer scores it", text: "Tech Aim works out the score and shows the shot on screen straight away." },
   { icon: FileText, title: "You keep the result", text: "At the end you get a report you can save as a PDF, print or share." },
+];
+
+const wholeRange = [
+  { title: "The targets", text: "Every lane has its own electronic target. Each one notices exactly where every shot lands." },
+  { title: "The line controller collects", text: "A control box called a PLC links up to 6 targets with cables and gathers all their shots in one place." },
+  { title: "The range laptop controls", text: "The Range Management System for Windows runs the whole match: names, start and stop, results and incidents." },
+  { title: "The supporter screen shows", text: "Everyone's scores appear on one page on a big screen, so supporters and coaches can follow live." },
 ];
 
 const rangeJobs = [
@@ -34,6 +41,7 @@ const needsToday = [
 const faq = [
   { q: "Do I need internet?", a: "No. Tech Aim works offline. Nothing is sent to the cloud." },
   { q: "Can one computer run several lanes?", a: "Not today. Each lane has its own computer. The Range Management System, in development, will let one laptop control the whole range." },
+  { q: "What is a PLC?", a: "A PLC is a small, tough industrial computer. In a Tech Aim range it is the line controller: it links up to 6 targets and passes all their shots to the range laptop." },
   { q: "Can I try the software first?", a: "Yes. Demo mode runs with simulated shots and no target, so you can see exactly how it works." },
   { q: "How do I plan my range?", a: "Tell us how many lanes you have and which distances you shoot. We will tell you what you need." },
 ];
@@ -58,7 +66,7 @@ export default function RangePage() {
       <PageHero
         eyebrow="How it works"
         title="How a Tech Aim range works"
-        description="Explained simply: what happens when you shoot, what one lane needs, and how a whole range will connect together."
+        description="Explained simply: what happens when you shoot, what one lane needs, and how all the targets connect into one range with a big screen for supporters."
       />
 
       {/* One lane */}
@@ -76,27 +84,39 @@ export default function RangePage() {
 
       {/* Whole range */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-2">
-          <div>
-            <div className="flex flex-wrap items-center gap-3">
-              <Eyebrow>A whole range</Eyebrow>
-              <Badge>In development</Badge>
-            </div>
-            <h2 className="mt-4 font-heading text-3xl font-bold text-brand-text-primary md:text-4xl">Range Management System</h2>
-            <p className="mt-4 max-w-xl leading-7">
-              Think of it as the range officer&apos;s control desk. All the lanes connect to one laptop, so one person can run the whole match.
-            </p>
-            <ul className="mt-6 space-y-3">
-              {rangeJobs.map((j) => (
-                <li key={j} className="flex items-start gap-3 text-sm leading-6">
-                  <CheckCircle2 className="mt-0.5 shrink-0 text-brand-neon" size={18} />
-                  {j}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-brand-text-muted">Not released yet. Ask us to be told when it is ready.</p>
-          </div>
-          <RangeDiagram />
+        <div className="flex flex-wrap items-center gap-3">
+          <Eyebrow>A whole range</Eyebrow>
+          <Badge>In development</Badge>
+        </div>
+        <h2 className="mt-4 font-heading text-3xl font-bold text-brand-text-primary md:text-4xl">Connecting all the targets together</h2>
+        <p className="mt-4 max-w-2xl leading-7">
+          Think of a classroom. Each target is a pupil writing down answers. The <strong className="text-brand-text-primary">line controller</strong> is the class
+          captain who collects everyone&apos;s answers. The <strong className="text-brand-text-primary">range laptop</strong> is the teacher who runs the lesson. And
+          the <strong className="text-brand-text-primary">supporter screen</strong> is the scoreboard on the wall that everyone can see.
+        </p>
+        <div className="mt-10 grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <RangeIllustration />
+          <ol className="space-y-4">
+            {wholeRange.map((w, i) => (
+              <li key={w.title} className="glass glow-hover p-6">
+                <span className="font-mono text-sm text-brand-neon">0{i + 1}</span>
+                <h3 className="mt-2 font-heading text-lg font-bold text-brand-text-primary">{w.title}</h3>
+                <p className="mt-2 text-sm leading-6">{w.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="mt-10 glass p-6 md:p-8">
+          <h3 className="font-heading text-xl font-bold text-brand-text-primary">What the range officer can do from one laptop</h3>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+            {rangeJobs.map((j) => (
+              <li key={j} className="flex items-start gap-3 text-sm leading-6">
+                <CheckCircle2 className="mt-0.5 shrink-0 text-brand-neon" size={18} />
+                {j}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-brand-text-muted">Range Management System for Windows · in development · ask us to be told when it is ready</p>
         </div>
       </section>
 
