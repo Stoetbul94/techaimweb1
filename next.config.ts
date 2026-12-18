@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   compress: true,
   outputFileTracingRoot: process.cwd(),
   images: {
+    // Serve images as-is: Vercel Hobby image-optimisation quota ran out (402), which blanked every picture.
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1440, 1920, 2048],
     imageSizes: [32, 48, 64, 96, 128, 256, 384],
