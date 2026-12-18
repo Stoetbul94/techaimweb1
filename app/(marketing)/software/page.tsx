@@ -16,11 +16,12 @@ const steps = [
 
 const tour = [
   {
-    img: "/images/software/choose-event.webp",
+    img: "/images/software/athlete-window.webp",
     w: 1235,
-    h: 906,
+    h: 777,
     title: "Choose your event",
-    text: "Enter the athlete's name, pick rifle or pistol, 10 m or 50 m, then a match, a final, open practice or a Training Lab programme.",
+    text: "The athlete enters their name, picks 10 m Air Rifle, 10 m Air Pistol, 50 m Prone or 50 m 3 Positions, then a match, a final, open practice or a Training Lab programme.",
+    caption: "Athlete screen · tablet version, in development",
   },
   {
     img: "/images/software/every-shot.webp",
@@ -75,11 +76,11 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Shot({ src, w, h, alt }: { src: string; w: number; h: number; alt: string }) {
+function Shot({ src, w, h, alt, caption }: { src: string; w: number; h: number; alt: string; caption?: string }) {
   return (
     <figure className={`glass mx-auto overflow-hidden p-2 ${h > w * 0.8 ? "max-w-md" : ""}`}>
       <Image src={src} width={w} height={h} alt={alt} sizes="(min-width: 1024px) 50vw, 100vw" className="h-auto w-full rounded" />
-      <figcaption className="px-2 pt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-brand-text-muted">Demo mode · simulated shots</figcaption>
+      <figcaption className="px-2 pt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-brand-text-muted">{caption ?? "Demo mode · simulated shots"}</figcaption>
     </figure>
   );
 }
@@ -122,7 +123,7 @@ export default function SoftwarePage() {
           {tour.map((t, i) => (
             <div key={t.title} className="grid items-center gap-8 lg:grid-cols-2">
               <div className={i % 2 ? "lg:order-2" : ""}>
-                <Shot src={t.img} w={t.w} h={t.h} alt={`Tech Aim software: ${t.title}`} />
+                <Shot src={t.img} w={t.w} h={t.h} alt={`Tech Aim software: ${t.title}`} caption={"caption" in t ? t.caption : undefined} />
               </div>
               <div>
                 <h3 className="font-heading text-2xl font-bold text-brand-text-primary md:text-3xl">{t.title}</h3>
