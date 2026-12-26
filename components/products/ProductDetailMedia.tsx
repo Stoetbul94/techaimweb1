@@ -36,6 +36,11 @@ export default function ProductDetailMedia({ slug, className }: ProductDetailMed
           ) : (
             <ProductImage asset={hero} variant="detail" priority glowOnHover />
           )}
+          {slug === "hunter" ? (
+            <p className="mt-3 text-sm text-brand-text-body">
+              Concept 3D render · in development, not yet built or tested · animal shown is an example
+            </p>
+          ) : null}
         </div>
       ) : null}
 
