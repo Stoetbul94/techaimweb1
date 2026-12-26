@@ -17,10 +17,8 @@ const staticRoutes: SitemapRouteConfig[] = [
   { path: "/range", changeFrequency: "monthly", priority: 0.8 },
   { path: "/analytics", changeFrequency: "monthly", priority: 0.85 },
   { path: "/downloads", changeFrequency: "monthly", priority: 0.75 },
-  { path: "/developers", changeFrequency: "monthly", priority: 0.75 },
   { path: "/support", changeFrequency: "monthly", priority: 0.7 },
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/news", changeFrequency: "weekly", priority: 0.7 },
   { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
 ];

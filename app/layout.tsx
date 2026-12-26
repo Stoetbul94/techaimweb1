@@ -7,6 +7,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { BRAND_NAME } from "@/lib/brand";
 import { getMetadataBase } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const sora = Sora({
@@ -105,6 +106,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <FloatingWhatsApp />
+        <Analytics />
       </body>
     </html>
   );

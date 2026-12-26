@@ -9,8 +9,6 @@ import { products } from "@/lib/products";
 const company = [
   { href: "/about", label: "About" },
   { href: "/analytics", label: "Analytics" },
-  { href: "/developers", label: "Developers / API" },
-  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
   { href: "/support", label: "Support" },
   { href: "/privacy", label: "Privacy Notice" },
