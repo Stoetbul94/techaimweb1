@@ -58,6 +58,12 @@ export const images = {
       front: entry("products/ta10-pro/ta10-pro-front", "TA10 Pro electronic target — front view"),
       hero: entry("products/ta10-pro/ta10-pro-front", "TA10 Pro precision electronic target system"),
     },
+    hunter: {
+      concept: entry(
+        "products/hunter/hunter-concept-front",
+        "Tech Aim Hunter target, concept 3D render with an example animal target (in development)",
+      ),
+    },
     ta50: {
       front: entry("products/ta50/ta50-front", "Match 50 electronic target — front view"),
       dashboardTablet: entry(
@@ -89,6 +95,7 @@ export const images = {
 export const productSlugImageMap: Partial<Record<string, ImageAsset>> = {
   "match-10": images.products.ta10Pro.front,
   "match-50": images.products.ta50.front,
+  hunter: images.products.hunter.concept,
 };
 
 /** Secondary images on product detail pages (hardware + tablet software UI) */

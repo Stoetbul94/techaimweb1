@@ -1,4 +1,11 @@
 {
+  "products/hunter/hunter-concept-front": {
+    "png": "/images/products/hunter/hunter-concept-front.png",
+    "webp": "/images/products/hunter/hunter-concept-front.webp",
+    "width": 698,
+    "height": 945,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoMABAAA4BaJZQCdAYrJgegi2MObgAA/th6MxV5+2E2dt7er9Eqw5jOEL8uPvoW7o4cYVlAi7NgezVb7glcVwVpizFYoBS7VFMsSc1YEHmPHn/BYGWAruoSBZ3gAA=="
+  },
   "products/ta10-classic/ta10-classic-perspective": {
     "png": "/images/products/ta10-classic/ta10-classic-perspective.png",
     "webp": "/images/products/ta10-classic/ta10-classic-perspective.webp",
