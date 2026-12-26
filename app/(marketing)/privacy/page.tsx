@@ -21,7 +21,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
       <>
         Only what you send us: your name, email address, and optionally your phone number, company, club or range, and the content of your
         message when you use the contact or support forms, email us, or message us on WhatsApp. We do not use advertising trackers on this
-        website.
+        website. We count visits with Vercel Web Analytics, which uses no cookies and gives us only totals (such as pages viewed, country and
+        device type), not who you are.
       </>
     ),
   },

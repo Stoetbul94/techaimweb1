@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
       { source: "/systems", destination: "/products", permanent: true },
       { source: "/systems/:path*", destination: "/products/:path*", permanent: true },
       { source: "/technology", destination: "/analytics", permanent: true },
+      // Hidden for now (Arnold, 26 Dec 2026): pages kept in the code, visitors sent to the home page.
+      { source: "/developers", destination: "/", permanent: false },
+      { source: "/news", destination: "/", permanent: false },
     ];
   },
 };
